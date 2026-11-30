@@ -1,0 +1,6 @@
+C:\Users\Sudarshan\Desktop\semester 5\CampusAid\bin\CampusAid.dll
+C:\Users\Sudarshan\Desktop\semester 5\CampusAid\bin\CampusAid.pdb
+C:\Users\Sudarshan\Desktop\semester 5\CampusAid\obj\Debug\CampusAid.csproj.AssemblyReference.cache
+C:\Users\Sudarshan\Desktop\semester 5\CampusAid\obj\Debug\CampusAid.csproj.CoreCompileInputs.cache
+C:\Users\Sudarshan\Desktop\semester 5\CampusAid\obj\Debug\CampusAid.dll
+C:\Users\Sudarshan\Desktop\semester 5\CampusAid\obj\Debug\CampusAid.pdb
